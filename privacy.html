@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Tintómetro</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav class="lang"><a href="en.html">← Tintómetro</a> · <a href="privacidad.html" hreflang="es">Español</a></nav>
+
+  <h1>Privacy policy</h1>
+  <p class="meta">Last updated: 28 November 2026</p>
+
+  <p>
+    This policy explains what data the Android app <strong>Tintómetro</strong>
+    (<code>es.pablogdt.calamar</code>) uses, why, and who it is shared with. In short:
+    <strong>there are no accounts or sign-up, your spots stay on your phone, and usage statistics are
+    only collected if you accept them.</strong>
+  </p>
+
+  <h2>Controller</h2>
+  <p>
+    The app developer (pablogdt), who can be contacted at
+    <a href="mailto:pablogdt@gmail.com">pablogdt@gmail.com</a>.
+  </p>
+
+  <h2>1. Data stored on your phone</h2>
+  <p>
+    Your favourite spots (coordinate and name), each spot's computed profile, downloaded forecasts, the
+    chosen language and your statistics choice are stored <strong>only in the app's storage on your
+    device</strong>. The developer has no servers and receives no copy. They are deleted when you remove
+    the spots or uninstall the app.
+  </p>
+
+  <h2>2. Location</h2>
+  <p>
+    The app only asks for location permission if you tap “📍 My location”. It is used once, to create a
+    spot where you are, and is handled just like a point picked on the map. The app does not access your
+    location in the background or track it continuously. You can grant approximate instead of precise
+    location.
+  </p>
+
+  <h2>3. External services that receive your spots' coordinates</h2>
+  <p>
+    To compute the forecast, the app sends each spot's coordinate (and a nearby point at sea) directly to
+    the public services below. As with any internet connection, these services also see your connection's
+    IP address. No identifier, name or email of yours is sent to them.
+  </p>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Service</th><th>Purpose</th><th>What it receives</th></tr>
+      <tr><td><a href="https://open-meteo.com/en/terms">Open-Meteo</a></td><td>Weather, marine and river-discharge forecast</td><td>Coordinates of the spot and the point at sea</td></tr>
+      <tr><td><a href="https://openfreemap.org">OpenFreeMap</a></td><td>Coastline, rivers and harbours (OpenStreetMap tiles)</td><td>Map tiles around the spot</td></tr>
+      <tr><td><a href="https://wiki.openstreetmap.org/wiki/Overpass_API">Overpass API</a></td><td>Fallback for the above</td><td>Spot coordinate</td></tr>
+      <tr><td><a href="https://www.opentopodata.org">Open Topo Data</a></td><td>Sea depth near the spot</td><td>Coordinates near the spot</td></tr>
+      <tr><td>Android Geocoder (<a href="https://policies.google.com/privacy">Google</a>)</td><td>Place name of the spot</td><td>Spot coordinate</td></tr>
+      <tr><td><a href="https://osmfoundation.org/wiki/Privacy_Policy">Nominatim (OpenStreetMap)</a></td><td>Place name, if the above fails</td><td>Spot coordinate</td></tr>
+      <tr><td><a href="https://www.ign.es">Instituto Geográfico Nacional</a> (Spain)</td><td>Map and aerial imagery in the spot picker</td><td>The map tiles you are viewing</td></tr>
+    </table>
+  </div>
+  <p>The purpose is to provide the service you request (the forecast for your spots).</p>
+
+  <h2>4. Usage statistics (only with your consent)</h2>
+  <p>
+    When you first open the app you are asked whether you accept anonymous usage statistics. If you
+    decline, nothing is collected. If you accept, the app uses
+    <a href="https://firebase.google.com/support/privacy">Google Analytics for Firebase</a> to learn which
+    features are used and which external services fail:
+  </p>
+  <ul>
+    <li>Usage events: spot added, rejected, moved or deleted, widget added or removed, detail opened, language chosen, forecast updated or failed, and the result and duration of each call to external services.</li>
+    <li>Data Firebase collects automatically: a random app-instance identifier, device model, Android and app version, language and approximate country or region.</li>
+  </ul>
+  <p>
+    Events <strong>never</strong> include your spots' coordinates or names, or any data that identifies you.
+    The app <strong>does not use the advertising ID</strong>, shows no ads and does not use this data for
+    advertising. The legal basis is your consent. You can withdraw it at any time in “ⓘ About”: collection
+    stops and analytics data stored on the device is deleted. Google processes this data as a processor and
+    may process it outside the EU under GDPR safeguards. It is kept for the retention period configured in
+    Google Analytics.
+  </p>
+
+  <h2>5. What we don't do</h2>
+  <ul>
+    <li>No accounts, sign-up or login.</li>
+    <li>We don't sell or share data with third parties.</li>
+    <li>No ads and no cross-app tracking.</li>
+    <li>No access to contacts, photos, files or other data on your phone.</li>
+  </ul>
+
+  <h2>6. Your rights</h2>
+  <p>
+    You can request access to, correction or deletion of your data, or object to its processing, by writing
+    to <a href="mailto:pablogdt@gmail.com">pablogdt@gmail.com</a>. Since the app has no accounts, the
+    developer cannot link analytics data to you. The most direct way to delete everything is to withdraw
+    consent and uninstall the app. You can also lodge a complaint with the
+    <a href="https://www.aepd.es">Spanish Data Protection Agency (AEPD)</a>.
+  </p>
+
+  <h2>7. Children</h2>
+  <p>The app is not directed at children under 14 and does not knowingly collect data from children.</p>
+
+  <h2>8. Changes</h2>
+  <p>If this policy changes, the new version will be published here with a new update date.</p>
+
+  <footer><a href="en.html">Tintómetro</a> · <a href="mailto:pablogdt@gmail.com">pablogdt@gmail.com</a></footer>
+</main>
+</body>
+</html>
